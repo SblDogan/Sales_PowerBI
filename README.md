@@ -16,6 +16,7 @@ Waterfall Chart; 2026 Satışlar; Satış Kanalları bazında kümülatif  görs
 
 
 DAX Formülleri
+
 Pareto Analizi; Toplam Satışlar
 
 ABC Analizi; Ürün Alt Kategori
