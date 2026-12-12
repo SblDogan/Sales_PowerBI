@@ -1,4 +1,4 @@
-Bu proje, satış veri setinin PowerBI_ Satış Analizi veritabanına aktarılması ve sorgular kullanılarak analiz edilmesini kapsamaktadır.
+Bu proje, Satış veri setinin PowerBI_ Satış Analizi veritabanına aktarılması ve sorgular kullanılarak analiz edilmesini kapsamaktadır.
 
 Sipariş_ID, Tarih, Müşteri_ID, Müşteri Segmenti, Bölge, Satış_Kanalı, Ürün_Kategorisi, Ürün_AltKategorisi, Adet, Maliyet, Toplam_Satış, Toplam_Kâr, Ödeme_Yöntemi
 
