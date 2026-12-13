@@ -4,7 +4,7 @@ Sipariş_ID, Tarih, Müşteri_ID, Müşteri Segmenti, Bölge, Satış_Kanalı, �
 
 Clustured Column Chart;  Satışlar ve  Karlar;  Çeyrekler  bazında görselleştirilmiştir.
 
-Matrix Visual; 2026 Satışlar ve Karlar; Bölge_ Ürün Kategori ve Satış Kanalları_Ürün Kategori bazında görselleştirilmiştir.
+Matrix Visual; 2026 Satışlar ve Karlar; Ürün Kategori_Bölge ve Ürün Kategori_Satış Kanalları bazında görselleştirilmiştir.
 
 Funnel Visual; 2026 Satışlar; Bölge_Ürün Kategorileri_Ürün Alt Kategorileri bazında görselleştirilmiştir.
 
